@@ -1,0 +1,15 @@
+while task.wait() do
+
+
+local args = {
+	"Server",
+	"Misc",
+	"Haki",
+	1
+}
+game:GetService("ReplicatedStorage"):WaitForChild("Remotes"):WaitForChild("Serverside"):FireServer(unpack(args))
+
+
+
+end
+
